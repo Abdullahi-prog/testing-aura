@@ -1,0 +1,5 @@
+@import url('./booking.css');
+.contact-grid { align-items: start; }
+.contact-card { padding: 24px; margin-bottom: 16px; }
+.contact-card a { color: var(--accent); font-weight: 800; }
+#hours-card ul { margin: 0; padding-left: 20px; color: var(--muted); }
